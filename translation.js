@@ -83,8 +83,8 @@ const aboutPopupT = {
 //// Support popup
 const supportT = { fr: "Support", en: "Support" };
 const supportPopupT = {
-  fr: 'Vous avez des questions ou trouvez des bugs ? Contactez Beignet0 sur Reddit, beignetSan sur Twitch, @beignet0.bsky.social sur Bluesky, beignet1139 sur Discord ou créez un ticket sur <a href="https://github.com/nterrien/pkmn-infinite-heardle/issues" target="_blank">Github</a>! <br><br>Vous pouvez également jouer à <a href="https://nterrien.github.io/pkmn-heardle/" title="Pokémon Heardle">Pokémon Heardle</a> tous les jours. Remerciez <a href="https://bsky.app/profile/sgtangel777.bsky.social" target="_blank">@SgtAngel777</a> et <a href="https://bsky.app/profile/nickwrightdata.ntw.app" target="_blank">@NickWrightData</a> les créateurs du Pokémon Heardle original !<br><br>Il existe également une version pour <a href="https://prateau.github.io/pmd-infinite-heardle/">Pokémon Donjon Mystère</a> grâce à Ipfil.',
-  en: 'Have questions/run into bugs? DM Beignet0 on Reddit, beignetSan on Twitch, @beignet0.bsky.social on Bluesky, beignet1139 on Discord or create an issue in <a href="https://github.com/nterrien/pkmn-infinite-heardle/issues" target="_blank">Github</a>!<br><br>You can also play <a href="https://nterrien.github.io/pkmn-heardle/" title="Pokémon Heardle">Pokémon Heardle</a> daily. Thank the Pokémon Heardle creators <a href="https://bsky.app/profile/sgtangel777.bsky.social" target="_blank">@SgtAngel777</a> and <a href="https://bsky.app/profile/nickwrightdata.ntw.app" target="_blank">@NickWrightData</a>!<br><br>There\'s also a version for <a href="https://prateau.github.io/pmd-infinite-heardle/">Pokémon Mystery Dungeon</a>, thanks to Ipfil.',
+  fr: 'Vous avez des questions ou trouvez des bugs ? Contactez Beignet0 sur Reddit, beignetSan sur Twitch, <a href="https://bsky.app/profile/beignet0.bsky.social">@beignet0.bsky.social</a> sur Bluesky, beignet1139 sur Discord ou créez un ticket sur <a href="https://github.com/nterrien/pkmn-infinite-heardle/issues" target="_blank">Github</a>! <br><br>Vous pouvez également jouer à <a href="https://nterrien.github.io/pkmn-heardle/" title="Pokémon Heardle">Pokémon Heardle</a> tous les jours. Remerciez <a href="https://bsky.app/profile/sgtangel777.bsky.social" target="_blank">@SgtAngel777</a> et <a href="https://bsky.app/profile/nickwrightdata.ntw.app" target="_blank">@NickWrightData</a> les créateurs du Pokémon Heardle original !<br><br>Il existe également une version pour <a href="https://prateau.github.io/pmd-infinite-heardle/">Pokémon Donjon Mystère</a> grâce à Ipfil.',
+  en: 'Have questions/run into bugs? DM Beignet0 on Reddit, beignetSan on Twitch, <a href="https://bsky.app/profile/beignet0.bsky.social">@beignet0.bsky.social</a> on Bluesky, beignet1139 on Discord or create an issue in <a href="https://github.com/nterrien/pkmn-infinite-heardle/issues" target="_blank">Github</a>!<br><br>You can also play <a href="https://nterrien.github.io/pkmn-heardle/" title="Pokémon Heardle">Pokémon Heardle</a> daily. Thank the Pokémon Heardle creators <a href="https://bsky.app/profile/sgtangel777.bsky.social" target="_blank">@SgtAngel777</a> and <a href="https://bsky.app/profile/nickwrightdata.ntw.app" target="_blank">@NickWrightData</a>!<br><br>There\'s also a version for <a href="https://prateau.github.io/pmd-infinite-heardle/">Pokémon Mystery Dungeon</a>, thanks to Ipfil.',
 };
 //// How to play popup
 const howToPlayT = { fr: "Comment jouer", en: "How to play" };
@@ -172,7 +172,7 @@ const placeholderT = {
   en: "Know it? Search for the artist / title",
 };
 const nextT = { fr: "Suivant", en: "Next" };
-const nextAriaT = { fr: "Musique suivant", en: "Next music" };
+const nextAriaT = { fr: "Musique suivante", en: "Next music" };
 const skipT = { fr: "Passer", en: "Skip" };
 const skippedT = { fr: "PASSÉE", en: "SKIPPED" };
 const goodAnswerT = {
