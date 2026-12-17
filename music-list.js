@@ -322,8 +322,8 @@ var musicNameList = [
   },
   {
     id: 47,
-    en: "Title Screen (Pokémon Gold & Pokémon Silver) - Gold/Silver",
-    fr: "Écran titre (Pokémon Or & Pokémon Argent) - Or/Argent",
+    en: "Title Screen - Gold/Silver",
+    fr: "Écran titre - Or/Argent",
     tags: ["Menu"],
   },
   {
